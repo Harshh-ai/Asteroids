@@ -3,4 +3,7 @@
 .venv/
 __pycache__/
 *.pyc
+game_events.jsonl
+game_state.jsonl__pycache__/
+*.pyc
 game_state.jsonl
